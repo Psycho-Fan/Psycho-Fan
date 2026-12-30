@@ -1,29 +1,34 @@
-# Hi, I’m Psycho_Fan 👋
+![Psycho_Fan — Full-stack developer in Poland, building nyxcode](assets/dusk.svg)
 
-I’m a full-stack developer based in Poland. I build websites, Discord bots and automation tools with **rojter** at [nyxcode](https://nyxcode.cc.cd/). You’ll also find me there as **pssyho**.
+<p align="center">
+  <a href="https://nyxcode.cc.cd/portfolio"><strong>Portfolio</strong></a> ·
+  <a href="mailto:pssyho@nyxcode.cc.cd">Email</a> ·
+  <a href="https://discord.com/users/1187151195001851924">Discord</a> ·
+  <a href="https://twitter.com/psychofan__">X</a>
+</p>
 
-[Browse our portfolio](https://nyxcode.cc.cd/portfolio) · [Email me](mailto:pssyho@nyxcode.cc.cd) · [Discord](https://discord.com/users/1187151195001851924) · [X / Twitter](https://twitter.com/psychofan__)
+I’m **Psycho_Fan**, or **pssyho** at [nyxcode](https://nyxcode.cc.cd/), where I build websites, Discord bots and automation tools with rojter.
 
-## What I’m building
+I work on both sides of our inbox. A Cloudflare Worker routes incoming mail to our Node.js server. The web app checks for new messages every five seconds and shows them in the right mailbox.
 
-At nyxcode, I work on both sides of the portfolio. Visitors can browse projects by category in three languages. Behind the scenes, we use an admin panel to publish projects and a shared inbox to handle enquiries.
+## Selected work
 
-A few demos you can try:
+<a href="https://nyxcode.cc.cd/warsztat"><img src="assets/warsztat.webp" width="32%" alt="Auto-Serwis Pro — workshop demo"></a>
+<a href="https://nyxcode.cc.cd/instalacje"><img src="assets/instalacje.webp" width="32%" alt="Instal-Term — heating and plumbing demo"></a>
+<a href="https://nyxcode.cc.cd/serwis-rowerowy"><img src="assets/serwis-rowerowy.webp" width="32%" alt="VertoBikes — bike shop demo"></a>
 
-- [AUTO-SERWIS PRO](https://nyxcode.cc.cd/warsztat) — a workshop site with service pricing and quick contact.
-- [INSTAL-TERM](https://nyxcode.cc.cd/instalacje) — a step-by-step guide to booking a heating or plumbing job.
-- [VertoBikes](https://nyxcode.cc.cd/serwis-rowerowy) — a bike catalogue with a responsive service comparison table.
+**01** &nbsp; [Auto-Serwis Pro](https://nyxcode.cc.cd/warsztat) &nbsp; / &nbsp; Workshop services, prices and one-tap calling.<br>
+**02** &nbsp; [Instal-Term](https://nyxcode.cc.cd/instalacje) &nbsp; / &nbsp; A three-step guide to arranging an installation.<br>
+**03** &nbsp; [VertoBikes](https://nyxcode.cc.cd/serwis-rowerowy) &nbsp; / &nbsp; Bike specs and a service comparison that fits on a phone.
 
-## My toolkit
+## Under the hood
 
-| Area | Technologies |
+| | Tools I use |
 | --- | --- |
-| Frontend | HTML, CSS, JavaScript |
-| Backend | Node.js, Python, .NET |
-| Data | PostgreSQL, Supabase, MySQL |
-| Infrastructure | Linux, Nginx, Cloudflare, Oracle Cloud, Google Cloud |
-| Development and design | Git, Playwright, Photoshop |
+| **Interfaces** | HTML · CSS · JavaScript · Photoshop |
+| **Services** | Node.js · Python · .NET |
+| **Data** | PostgreSQL · Supabase · MySQL |
+| **Deployment** | Linux · Nginx · Cloudflare · Oracle Cloud · Google Cloud |
+| **Testing & version control** | Playwright · Git |
 
-## Get in touch
-
-For a project estimate, email [kontakt@nyxcode.cc.cd](mailto:kontakt@nyxcode.cc.cd) with a short description of what you need, who will use it and any deadlines. For a question about my work, reach me directly at [pssyho@nyxcode.cc.cd](mailto:pssyho@nyxcode.cc.cd).
+**Building something?** [Tell us about your project](mailto:kontakt@nyxcode.cc.cd) or [write to me directly](mailto:pssyho@nyxcode.cc.cd).
