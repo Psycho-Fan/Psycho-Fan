@@ -1,123 +1,29 @@
-<div align="center">
-  
-# 👋 Welcome to My Digital Space
+# Hi, I’m Psycho_Fan 👋
 
-### I'm Psycho_Fan
-#### 🚀 Full-Stack Developer | 🇵🇱 Based in Poland
+I’m a full-stack developer based in Poland. I build websites, Discord bots and automation tools with **rojter** at [nyxcode](https://nyxcode.cc.cd/). You’ll also find me there as **pssyho**.
 
-<img src="https://komarev.com/ghpvc/?username=psycho-fan&label=Profile%20views&color=blueviolet&style=for-the-badge" alt="profile views" />
+[Browse our portfolio](https://nyxcode.cc.cd/portfolio) · [Email me](mailto:pssyho@nyxcode.cc.cd) · [Discord](https://discord.com/users/1187151195001851924) · [X / Twitter](https://twitter.com/psychofan__)
 
----
+## What I’m building
 
-## 🎯 About Me
+At nyxcode, I work on both sides of the portfolio. Visitors can browse projects by category in three languages. Behind the scenes, we use an admin panel to publish projects and a shared inbox to handle enquiries.
 
-```typescript
-const psycho_fan = {
-    location: "Poland 🇵🇱",
-    role: "Full-Stack Developer",
-    currentFocus: ["Frontend Magic", "Backend Engineering"],
-    learning: ["HTML5", "CSS3", "JavaScript", "Python"],
-    portfolio: "https://pssyho.site/",
-    contact: "litecode@pssyho.site"
-};
-```
+A few demos you can try:
 
----
+- [AUTO-SERWIS PRO](https://nyxcode.cc.cd/warsztat) — a workshop site with service pricing and quick contact.
+- [INSTAL-TERM](https://nyxcode.cc.cd/instalacje) — a step-by-step guide to booking a heating or plumbing job.
+- [VertoBikes](https://nyxcode.cc.cd/serwis-rowerowy) — a bike catalogue with a responsive service comparison table.
 
-## 🛠️ Tech Arsenal
+## My toolkit
 
-### Languages
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+| Area | Technologies |
+| --- | --- |
+| Frontend | HTML, CSS, JavaScript |
+| Backend | Node.js, Python, .NET |
+| Data | PostgreSQL, Supabase, MySQL |
+| Infrastructure | Linux, Nginx, Cloudflare, Oracle Cloud, Google Cloud |
+| Development and design | Git, Playwright, Photoshop |
 
-### Frameworks & Tools
-![Node.js](https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+## Get in touch
 
-### DevOps & Cloud
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
-
-### Design
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=for-the-badge&logo=Adobe%20Photoshop&logoColor=black)
-
----
-
-## 🔥 Current Focus
-
-<div align="center">
-
-```diff
-+ Building robust full-stack applications
-+ Exploring modern web technologies  
-+ Creating beautiful, user-friendly interfaces
-+ Continuously learning and improving
-```
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-  
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=google-chrome&logoColor=white)](https://pssyho.site/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:litecode@pssyho.site)
-[![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/psychofan__)
-[![Discord](https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1187151195001851924)
-
-</div>
-
----
-
-## 💬 Discord Activity
-
-<div align="center">
-  
-[![Discord Presence](https://lanyard.cnrad.dev/api/1187151195001851924?theme=dark&bg=0d1117&borderRadius=10px&animated=true)](https://discord.com/users/1187151195001851924)
-
-</div>
-
----
-
-## 📫 Get In Touch
-
-<div align="center">
-
-| 💼 Portfolio | 📧 Email | 🐦 Twitter | 💬 Discord |
-|:---:|:---:|:---:|:---:|
-| [pssyho.site](https://pssyho.site/) | litecode@pssyho.site | [@psychofan__](https://twitter.com/psychofan__) | Psycho_Fan |
-
-</div>
-
----
-
-## 🎨 What I'm Working On
-
-<div align="center">
-
-| Frontend | Backend | DevOps |
-|:---:|:---:|:---:|
-| 🎨 Responsive UI/UX | ⚙️ RESTful APIs | ☁️ Cloud Deployment |
-| ⚡ Modern JavaScript | 🗄️ Database Design | 🐧 Linux Administration |
-| 🎭 CSS Animations | 🔐 Authentication | 🔧 Server Configuration |
-
-</div>
-
----
-
-<div align="center">
-
-### 💭 *"Code is poetry written in logic"*
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer&fontSize=90" width="100%"/>
-
-**Thanks for visiting! Feel free to reach out if you want to collaborate on something awesome! 🚀**
-
-</div>
+For a project estimate, email [kontakt@nyxcode.cc.cd](mailto:kontakt@nyxcode.cc.cd) with a short description of what you need, who will use it and any deadlines. For a question about my work, reach me directly at [pssyho@nyxcode.cc.cd](mailto:pssyho@nyxcode.cc.cd).
